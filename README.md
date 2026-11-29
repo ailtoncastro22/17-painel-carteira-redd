@@ -1,5 +1,7 @@
 # 📊 Painel da Carteira de Projetos REDD+
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Painel para quem gerencia uma carteira de projetos de carbono acompanhar, num só lugar, **se a floresta está de pé, quantos créditos saíram, quanto foi vendido e o que precisa de atenção neste mês**. Ele junta o resultado de campo (desmatamento observado × linha de base), o ciclo dos créditos (monitorado, em verificação, emitido, vendido, aposentado), os alertas de desmatamento com a checagem de campo e o cronograma de cada projeto.
 
 ![Painel](outputs/painel_previa.png)
