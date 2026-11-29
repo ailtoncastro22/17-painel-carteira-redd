@@ -1,0 +1,26 @@
+projeto,marco,data,concluido
+P01,Relatório de monitoramento 2026,2027-03-31,False
+P01,Consulta às comunidades (anual),2026-12-10,False
+P01,Renovação da linha de base,2025-06-30,True
+P01,Verificação 2025–2026 (Auditora Andes Certificação),2027-06-15,False
+P02,Relatório de monitoramento 2026,2027-03-31,False
+P02,Consulta às comunidades (anual),2026-12-10,False
+P02,Renovação da linha de base,2023-06-30,True
+P02,Verificação 2025–2026 (Verde Norte Auditores),2027-08-15,False
+P03,Relatório de monitoramento 2026,2027-03-31,False
+P03,Consulta às comunidades (anual),2027-05-20,False
+P03,Renovação da linha de base,2026-06-30,True
+P03,Verificação 2025–2026 (GeoCert Validação),2027-05-15,False
+P04,Relatório de monitoramento 2026,2027-03-31,False
+P04,Consulta às comunidades (anual),2026-10-10,False
+P04,Renovação da linha de base,2029-06-30,False
+P04,Visita de validação em campo,2026-11-12,False
+P04,Registro no padrão,2027-04-30,False
+P05,Relatório de monitoramento 2026,2027-03-31,False
+P05,Consulta às comunidades (anual),2026-12-10,False
+P05,Renovação da linha de base,2024-06-30,True
+P05,Verificação 2025–2026 (Verde Norte Auditores),2027-06-15,False
+P06,Relatório de monitoramento 2026,2027-03-31,False
+P06,Consulta às comunidades (anual),2026-10-10,True
+P06,Renovação da linha de base,2027-06-30,False
+P06,Resposta às pendências da auditoria,2026-12-18,False

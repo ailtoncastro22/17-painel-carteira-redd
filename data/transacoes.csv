@@ -1,0 +1,143 @@
+projeto,data,vintage,tipo,creditos,preco_usd,setor_comprador
+P02,2019-09-21,2018,Venda,45550,5.95,Tecnologia
+P02,2019-11-03,2018,Venda,20724,6.05,Aviação
+P02,2019-12-25,2018,Aposentadoria,54157,4.86,Energia
+P02,2019-12-26,2017,Aposentadoria,43287,6.11,Tecnologia
+P02,2020-02-09,2018,Venda,16574,5.4,Energia
+P02,2020-02-11,2017,Aposentadoria,27394,5.7,Bens de consumo
+P02,2020-03-08,2018,Venda,21654,5.0,Mineração
+P02,2020-04-04,2017,Aposentadoria,31801,6.45,Mineração
+P02,2020-04-11,2018,Aposentadoria,47356,4.94,Bancos
+P02,2020-05-11,2018,Venda,13041,5.53,Bens de consumo
+P02,2020-06-10,2017,Venda,27575,5.93,Tecnologia
+P02,2020-08-17,2017,Aposentadoria,40102,6.62,Aviação
+P05,2020-10-13,2018,Venda,65382,5.98,Bens de consumo
+P02,2020-10-26,2017,Venda,16902,6.29,Aviação
+P05,2020-11-14,2019,Aposentadoria,22126,6.29,Bens de consumo
+P05,2020-11-28,2018,Venda,24987,6.81,Mineração
+P02,2020-12-11,2017,Venda,11891,6.57,Aviação
+P05,2021-01-29,2019,Venda,44737,5.25,Aviação
+P05,2021-03-17,2019,Venda,12988,7.12,Energia
+P02,2021-11-05,2019,Aposentadoria,46815,6.05,Energia
+P01,2021-11-19,2019,Venda,45379,6.94,Energia
+P01,2022-01-02,2020,Aposentadoria,35550,5.73,Aviação
+P02,2022-01-15,2019,Venda,18384,5.83,Energia
+P02,2022-01-19,2020,Venda,36564,6.29,Bens de consumo
+P01,2022-01-28,2019,Venda,44116,6.69,Energia
+P02,2022-02-23,2019,Venda,13828,6.22,Tecnologia
+P02,2022-03-12,2020,Aposentadoria,46152,6.45,Mineração
+P01,2022-03-15,2020,Venda,58232,7.54,Bancos
+P01,2022-03-30,2019,Aposentadoria,21783,7.67,Bens de consumo
+P02,2022-04-08,2019,Venda,14514,7.03,Energia
+P02,2022-04-25,2020,Venda,45338,7.52,Tecnologia
+P01,2022-05-04,2020,Aposentadoria,50991,6.38,Bens de consumo
+P01,2022-06-17,2019,Venda,23985,6.66,Energia
+P02,2022-06-19,2019,Venda,36327,7.27,Energia
+P02,2022-06-28,2020,Aposentadoria,15973,6.63,Bancos
+P01,2022-07-11,2020,Venda,66640,7.24,Bancos
+P01,2022-07-14,2019,Venda,47899,7.02,Bens de consumo
+P01,2022-08-08,2019,Aposentadoria,25179,7.11,Bancos
+P01,2022-08-15,2020,Venda,14527,6.55,Tecnologia
+P02,2022-08-27,2019,Venda,32846,6.46,Aviação
+P02,2022-10-01,2019,Venda,18049,8.03,Energia
+P05,2022-10-05,2020,Aposentadoria,23685,7.43,Bens de consumo
+P03,2022-11-03,2021,Venda,18796,6.43,Mineração
+P05,2022-12-02,2020,Venda,39279,7.53,Tecnologia
+P05,2022-12-02,2021,Aposentadoria,38430,8.39,Aviação
+P03,2022-12-05,2021,Venda,13872,6.71,Energia
+P03,2022-12-07,2020,Aposentadoria,39123,6.37,Tecnologia
+P05,2023-01-11,2020,Aposentadoria,22751,7.19,Bens de consumo
+P03,2023-01-29,2020,Venda,38713,7.34,Bancos
+P05,2023-01-31,2021,Aposentadoria,50348,6.74,Tecnologia
+P03,2023-02-14,2021,Aposentadoria,16776,5.69,Mineração
+P05,2023-02-14,2020,Venda,4860,6.52,Energia
+P03,2023-03-07,2020,Venda,17503,7.04,Aviação
+P05,2023-04-08,2021,Aposentadoria,26444,6.46,Tecnologia
+P03,2023-04-23,2021,Venda,25193,6.6,Aviação
+P03,2023-05-17,2020,Venda,26697,6.49,Aviação
+P03,2023-06-15,2021,Aposentadoria,21931,6.07,Mineração
+P03,2023-07-26,2020,Aposentadoria,19700,5.91,Energia
+P03,2023-08-11,2021,Venda,12033,6.55,Energia
+P01,2023-09-15,2021,Aposentadoria,37058,7.45,Aviação
+P02,2023-09-29,2022,Venda,53903,7.57,Energia
+P01,2023-11-02,2021,Aposentadoria,51063,6.92,Bens de consumo
+P01,2023-11-29,2021,Venda,44948,7.32,Mineração
+P02,2023-12-06,2022,Venda,33491,7.11,Aviação
+P01,2023-12-09,2022,Aposentadoria,61633,8.69,Bens de consumo
+P01,2023-12-26,2021,Venda,55288,8.9,Bancos
+P06,2023-12-26,2021,Venda,22573,6.76,Bancos
+P06,2023-12-29,2022,Venda,19656,6.48,Energia
+P01,2024-01-20,2022,Aposentadoria,49846,8.74,Bancos
+P06,2024-01-30,2021,Aposentadoria,18013,7.47,Energia
+P02,2024-01-30,2021,Venda,21515,8.85,Mineração
+P02,2024-02-13,2022,Aposentadoria,38092,8.64,Mineração
+P01,2024-02-14,2021,Venda,60184,9.1,Aviação
+P01,2024-02-24,2022,Venda,42405,7.03,Tecnologia
+P02,2024-02-24,2021,Venda,48716,7.66,Bancos
+P06,2024-03-04,2022,Venda,22776,7.54,Energia
+P01,2024-03-21,2022,Venda,38844,7.53,Bancos
+P02,2024-04-07,2021,Venda,32456,8.61,Bens de consumo
+P06,2024-04-09,2021,Venda,14586,7.18,Aviação
+P06,2024-04-13,2022,Venda,25781,6.88,Mineração
+P02,2024-04-19,2022,Venda,41060,8.92,Energia
+P01,2024-04-28,2021,Venda,7095,7.31,Bens de consumo
+P06,2024-05-15,2022,Venda,12878,7.14,Mineração
+P01,2024-05-25,2022,Venda,22317,9.09,Tecnologia
+P02,2024-06-04,2021,Venda,40344,7.81,Bens de consumo
+P06,2024-06-12,2021,Venda,16013,7.09,Mineração
+P02,2024-06-24,2022,Venda,14378,7.51,Bens de consumo
+P02,2024-07-24,2021,Aposentadoria,27630,8.68,Aviação
+P06,2024-08-05,2021,Aposentadoria,15557,6.87,Energia
+P05,2024-09-03,2023,Aposentadoria,38499,8.46,Mineração
+P02,2024-09-04,2021,Aposentadoria,16270,8.05,Tecnologia
+P06,2024-10-03,2023,Venda,20317,7.67,Energia
+P06,2024-10-08,2021,Venda,18083,7.47,Bancos
+P03,2024-10-29,2023,Aposentadoria,35225,7.22,Aviação
+P03,2024-10-30,2022,Aposentadoria,26887,7.59,Energia
+P02,2024-11-05,2021,Venda,30647,9.61,Bancos
+P05,2024-11-09,2023,Venda,25835,7.34,Bens de consumo
+P06,2024-11-21,2023,Venda,18608,6.84,Bancos
+P03,2024-11-27,2023,Aposentadoria,25214,7.8,Bens de consumo
+P05,2024-12-25,2023,Venda,33128,7.67,Bancos
+P03,2024-12-27,2022,Venda,19722,7.29,Energia
+P05,2025-01-04,2022,Aposentadoria,35524,9.84,Energia
+P06,2025-01-10,2023,Venda,19870,8.6,Aviação
+P03,2025-01-24,2022,Venda,19291,6.88,Energia
+P03,2025-02-10,2023,Venda,23182,8.68,Tecnologia
+P05,2025-02-22,2022,Venda,52896,8.86,Energia
+P06,2025-03-25,2023,Aposentadoria,10364,8.28,Aviação
+P03,2025-03-26,2022,Venda,35446,8.6,Mineração
+P05,2025-04-01,2022,Venda,8013,8.84,Aviação
+P03,2025-04-07,2023,Venda,42961,8.41,Mineração
+P03,2025-05-07,2023,Aposentadoria,35860,7.92,Bens de consumo
+P03,2025-05-17,2022,Venda,21130,6.58,Aviação
+P06,2025-05-29,2023,Aposentadoria,14397,8.77,Bancos
+P03,2025-07-16,2023,Venda,14079,7.38,Energia
+P06,2025-07-27,2023,Aposentadoria,5667,7.46,Energia
+P03,2025-10-03,2023,Venda,13508,8.13,Bancos
+P02,2025-10-22,2024,Venda,16463,9.82,Mineração
+P01,2025-11-01,2023,Venda,27331,7.81,Bancos
+P02,2025-11-22,2023,Venda,19646,10.07,Bancos
+P02,2025-11-22,2024,Venda,43210,8.69,Bens de consumo
+P02,2026-01-01,2023,Venda,25636,8.8,Aviação
+P02,2026-01-02,2024,Venda,32170,9.84,Mineração
+P01,2026-01-12,2024,Venda,35244,8.05,Energia
+P01,2026-01-16,2023,Aposentadoria,37928,8.16,Bancos
+P02,2026-02-14,2024,Venda,42987,8.56,Aviação
+P01,2026-02-18,2024,Venda,49191,8.39,Mineração
+P02,2026-02-19,2023,Aposentadoria,42212,8.04,Aviação
+P01,2026-03-18,2023,Venda,38216,10.4,Mineração
+P02,2026-03-30,2023,Aposentadoria,29624,9.9,Tecnologia
+P01,2026-04-18,2024,Venda,38448,8.01,Energia
+P02,2026-04-25,2024,Aposentadoria,18655,10.39,Bancos
+P01,2026-05-15,2023,Venda,61838,10.75,Bens de consumo
+P02,2026-06-14,2023,Venda,45626,8.96,Aviação
+P01,2026-06-15,2024,Aposentadoria,47977,8.36,Bens de consumo
+P02,2026-06-26,2024,Venda,14889,9.73,Mineração
+P01,2026-07-24,2023,Venda,50697,9.55,Aviação
+P02,2026-07-24,2023,Venda,17690,10.46,Tecnologia
+P01,2026-08-17,2024,Venda,56325,10.13,Mineração
+P01,2026-09-21,2023,Venda,42341,9.29,Bancos
+P03,2026-09-30,2024,Venda,16612,8.42,Mineração
+P05,2026-10-19,2024,Aposentadoria,31210,9.25,Energia
+P03,2026-10-28,2024,Aposentadoria,32534,8.34,Bancos

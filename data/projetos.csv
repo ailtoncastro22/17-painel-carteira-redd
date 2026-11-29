@@ -1,0 +1,7 @@
+id,nome,uf,lat,lon,area_ha,padrao,metodologia,situacao,inicio_creditos,taxa_linha_base_pct,efetividade_alvo,estoque_tco2e_ha,vvb,renovacao_linha_base
+P01,REDD+ Rio Tapiri,PA,-3.75,-50.95,85000,VCS (Verra),VM0048,Registrado,2019,1.1,0.82,640,Auditora Andes Certificação,2025
+P02,Floresta do Jauari,AM,-2.85,-59.4,120000,VCS (Verra),VM0015,Registrado,2017,0.55,0.78,700,Verde Norte Auditores,2023
+P03,Serra do Cachimbo,PA,-8.6,-55.2,42000,Cercarbono,M/LU-REDD+,Registrado,2020,1.4,0.85,610,GeoCert Validação,2026
+P04,Vale do Guaporé,RO,-11.8,-62.4,60000,VCS (Verra),VM0048,Em validação,2023,1.6,0.8,590,Auditora Andes Certificação,2029
+P05,Alto Juruá,AC,-8.9,-72.3,95000,VCS (Verra),VM0015,Registrado,2018,0.8,0.74,680,Verde Norte Auditores,2024
+P06,Nascentes do Xingu,MT,-11.6,-53.9,38000,Cercarbono,M/LU-REDD+,Em verificação,2021,1.3,0.83,520,GeoCert Validação,2027

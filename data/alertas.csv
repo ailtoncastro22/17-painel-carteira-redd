@@ -1,0 +1,603 @@
+projeto,mes,area_ha,situacao
+P01,2024-11,0.7,Confirmado
+P01,2024-11,4.2,Confirmado
+P01,2024-11,1.9,Falso positivo
+P01,2024-12,10.9,Falso positivo
+P01,2024-12,10.8,Confirmado
+P01,2025-01,3.3,Confirmado
+P01,2025-01,1.6,Falso positivo
+P01,2025-01,5.8,Confirmado
+P01,2025-01,0.7,Falso positivo
+P01,2025-03,2.6,Falso positivo
+P01,2025-03,5.4,Falso positivo
+P01,2025-03,2.2,Confirmado
+P01,2025-04,2.5,Falso positivo
+P01,2025-04,2.2,Confirmado
+P01,2025-05,3.0,Confirmado
+P01,2025-06,2.7,Confirmado
+P01,2025-07,2.2,Confirmado
+P01,2025-07,2.4,Confirmado
+P01,2025-07,2.1,Confirmado
+P01,2025-07,2.9,Confirmado
+P01,2025-07,1.3,Confirmado
+P01,2025-08,4.1,Confirmado
+P01,2025-08,3.9,Confirmado
+P01,2025-08,3.6,Confirmado
+P01,2025-08,3.9,Confirmado
+P01,2025-08,2.6,Confirmado
+P01,2025-08,2.0,Confirmado
+P01,2025-08,4.6,Confirmado
+P01,2025-08,1.5,Confirmado
+P01,2025-09,4.8,Falso positivo
+P01,2025-09,1.8,Confirmado
+P01,2025-09,2.8,Confirmado
+P01,2025-09,2.9,Confirmado
+P01,2025-10,2.8,Confirmado
+P01,2025-10,2.5,Confirmado
+P01,2025-10,1.6,Confirmado
+P01,2025-10,2.2,Confirmado
+P01,2025-10,3.2,Confirmado
+P01,2025-10,2.0,Falso positivo
+P01,2025-10,2.3,Confirmado
+P01,2025-10,3.0,Confirmado
+P01,2025-10,1.2,Falso positivo
+P01,2025-11,5.4,Confirmado
+P01,2025-11,3.9,Falso positivo
+P01,2025-11,5.0,Confirmado
+P01,2025-12,0.4,Falso positivo
+P01,2025-12,1.7,Confirmado
+P01,2026-01,10.7,Confirmado
+P01,2026-02,1.5,Falso positivo
+P01,2026-02,1.8,Confirmado
+P01,2026-02,7.1,Confirmado
+P01,2026-03,1.2,Confirmado
+P01,2026-04,2.7,Confirmado
+P01,2026-04,3.4,Confirmado
+P01,2026-05,6.1,Confirmado
+P01,2026-05,4.8,Confirmado
+P01,2026-05,3.4,Falso positivo
+P01,2026-06,6.4,Confirmado
+P01,2026-06,2.0,Confirmado
+P01,2026-06,3.2,Confirmado
+P01,2026-06,11.6,Confirmado
+P01,2026-07,2.4,Confirmado
+P01,2026-07,2.5,Falso positivo
+P01,2026-07,3.1,Pendente
+P01,2026-07,5.0,Falso positivo
+P01,2026-07,8.3,Pendente
+P01,2026-07,3.2,Confirmado
+P01,2026-08,5.4,Falso positivo
+P01,2026-08,9.6,Falso positivo
+P01,2026-08,3.4,Pendente
+P01,2026-08,3.1,Falso positivo
+P01,2026-08,5.5,Pendente
+P01,2026-08,22.0,Pendente
+P01,2026-08,3.7,Confirmado
+P01,2026-08,12.3,Confirmado
+P01,2026-09,2.8,Pendente
+P01,2026-09,4.3,Pendente
+P01,2026-09,0.9,Pendente
+P01,2026-09,3.5,Confirmado
+P01,2026-09,1.3,Pendente
+P01,2026-09,2.0,Confirmado
+P01,2026-09,7.2,Pendente
+P01,2026-09,2.8,Pendente
+P01,2026-09,10.9,Pendente
+P01,2026-10,3.8,Pendente
+P01,2026-10,3.3,Pendente
+P01,2026-10,2.2,Pendente
+P01,2026-10,2.2,Pendente
+P01,2026-10,2.3,Confirmado
+P01,2026-10,7.1,Pendente
+P01,2026-10,4.2,Pendente
+P01,2026-10,2.4,Pendente
+P02,2024-11,0.7,Confirmado
+P02,2024-12,2.3,Confirmado
+P02,2024-12,1.3,Falso positivo
+P02,2024-12,2.1,Falso positivo
+P02,2025-01,8.0,Falso positivo
+P02,2025-01,1.3,Confirmado
+P02,2025-01,0.7,Confirmado
+P02,2025-01,1.3,Confirmado
+P02,2025-01,0.9,Confirmado
+P02,2025-02,11.4,Confirmado
+P02,2025-02,2.5,Confirmado
+P02,2025-03,3.1,Confirmado
+P02,2025-03,1.3,Falso positivo
+P02,2025-03,2.2,Confirmado
+P02,2025-03,0.7,Confirmado
+P02,2025-03,2.2,Falso positivo
+P02,2025-04,12.2,Confirmado
+P02,2025-04,8.9,Confirmado
+P02,2025-04,7.4,Falso positivo
+P02,2025-04,1.4,Confirmado
+P02,2025-04,4.4,Falso positivo
+P02,2025-04,3.2,Confirmado
+P02,2025-05,6.6,Falso positivo
+P02,2025-06,4.7,Confirmado
+P02,2025-06,1.1,Confirmado
+P02,2025-06,1.3,Confirmado
+P02,2025-06,4.5,Confirmado
+P02,2025-06,8.6,Falso positivo
+P02,2025-07,1.0,Confirmado
+P02,2025-07,11.3,Confirmado
+P02,2025-07,19.2,Confirmado
+P02,2025-07,3.7,Confirmado
+P02,2025-07,2.7,Confirmado
+P02,2025-07,5.0,Confirmado
+P02,2025-07,2.4,Confirmado
+P02,2025-07,1.1,Confirmado
+P02,2025-07,5.0,Confirmado
+P02,2025-07,1.6,Confirmado
+P02,2025-07,7.0,Confirmado
+P02,2025-07,4.8,Confirmado
+P02,2025-07,2.5,Confirmado
+P02,2025-08,3.5,Falso positivo
+P02,2025-08,2.2,Confirmado
+P02,2025-08,2.9,Falso positivo
+P02,2025-08,14.1,Confirmado
+P02,2025-08,3.0,Confirmado
+P02,2025-08,6.2,Falso positivo
+P02,2025-08,2.1,Falso positivo
+P02,2025-09,4.3,Falso positivo
+P02,2025-09,1.8,Confirmado
+P02,2025-09,12.4,Confirmado
+P02,2025-09,5.3,Confirmado
+P02,2025-09,3.3,Falso positivo
+P02,2025-09,1.1,Falso positivo
+P02,2025-09,11.2,Confirmado
+P02,2025-09,2.1,Falso positivo
+P02,2025-09,5.6,Falso positivo
+P02,2025-09,1.6,Falso positivo
+P02,2025-09,10.1,Confirmado
+P02,2025-10,1.3,Confirmado
+P02,2025-10,2.0,Confirmado
+P02,2025-10,4.0,Confirmado
+P02,2025-10,5.7,Confirmado
+P02,2025-11,3.1,Confirmado
+P02,2025-11,5.4,Confirmado
+P02,2025-11,11.9,Falso positivo
+P02,2025-11,4.0,Falso positivo
+P02,2025-11,22.6,Confirmado
+P02,2025-12,2.1,Confirmado
+P02,2025-12,3.4,Falso positivo
+P02,2025-12,3.3,Confirmado
+P02,2026-01,0.5,Confirmado
+P02,2026-01,5.5,Confirmado
+P02,2026-01,6.2,Confirmado
+P02,2026-01,8.1,Falso positivo
+P02,2026-02,4.7,Falso positivo
+P02,2026-02,3.3,Confirmado
+P02,2026-02,1.7,Confirmado
+P02,2026-02,3.2,Falso positivo
+P02,2026-03,1.6,Falso positivo
+P02,2026-03,5.0,Confirmado
+P02,2026-03,12.8,Falso positivo
+P02,2026-03,16.8,Falso positivo
+P02,2026-04,2.6,Confirmado
+P02,2026-04,3.0,Confirmado
+P02,2026-04,4.1,Confirmado
+P02,2026-04,2.0,Confirmado
+P02,2026-04,0.8,Confirmado
+P02,2026-05,4.5,Confirmado
+P02,2026-05,1.1,Falso positivo
+P02,2026-05,2.7,Confirmado
+P02,2026-05,4.4,Confirmado
+P02,2026-06,4.6,Falso positivo
+P02,2026-06,6.7,Falso positivo
+P02,2026-07,1.5,Confirmado
+P02,2026-07,3.0,Confirmado
+P02,2026-07,2.8,Falso positivo
+P02,2026-07,5.6,Confirmado
+P02,2026-07,4.3,Falso positivo
+P02,2026-07,2.3,Pendente
+P02,2026-07,9.0,Confirmado
+P02,2026-07,7.2,Confirmado
+P02,2026-07,3.6,Pendente
+P02,2026-07,8.8,Pendente
+P02,2026-07,1.5,Falso positivo
+P02,2026-08,1.8,Pendente
+P02,2026-08,1.5,Confirmado
+P02,2026-08,4.3,Confirmado
+P02,2026-08,0.5,Pendente
+P02,2026-08,0.8,Falso positivo
+P02,2026-09,5.8,Pendente
+P02,2026-09,1.0,Pendente
+P02,2026-09,4.0,Pendente
+P02,2026-09,1.2,Pendente
+P02,2026-09,0.9,Pendente
+P02,2026-09,4.6,Pendente
+P02,2026-09,1.8,Pendente
+P02,2026-09,3.7,Pendente
+P02,2026-09,1.3,Pendente
+P02,2026-09,3.5,Pendente
+P02,2026-09,8.1,Confirmado
+P02,2026-09,24.7,Pendente
+P02,2026-09,1.7,Pendente
+P02,2026-09,1.5,Pendente
+P02,2026-09,1.2,Pendente
+P02,2026-10,12.2,Pendente
+P02,2026-10,10.2,Confirmado
+P02,2026-10,1.8,Pendente
+P02,2026-10,0.9,Pendente
+P02,2026-10,1.7,Pendente
+P02,2026-10,4.8,Pendente
+P02,2026-10,13.1,Pendente
+P03,2024-11,0.7,Falso positivo
+P03,2025-01,2.3,Confirmado
+P03,2025-04,1.2,Confirmado
+P03,2025-05,1.9,Confirmado
+P03,2025-06,5.1,Confirmado
+P03,2025-07,3.4,Confirmado
+P03,2025-07,3.7,Confirmado
+P03,2025-07,9.1,Confirmado
+P03,2025-08,0.9,Confirmado
+P03,2025-08,3.7,Confirmado
+P03,2025-08,1.5,Confirmado
+P03,2025-08,1.6,Confirmado
+P03,2025-09,1.0,Confirmado
+P03,2025-09,5.1,Confirmado
+P03,2025-09,2.4,Confirmado
+P03,2025-09,1.9,Falso positivo
+P03,2025-10,3.9,Falso positivo
+P03,2025-10,2.3,Confirmado
+P03,2025-10,14.1,Confirmado
+P03,2025-11,7.3,Confirmado
+P03,2025-12,1.2,Confirmado
+P03,2025-12,6.2,Confirmado
+P03,2026-03,4.3,Confirmado
+P03,2026-03,2.4,Confirmado
+P03,2026-03,1.4,Confirmado
+P03,2026-03,1.5,Falso positivo
+P03,2026-05,3.2,Confirmado
+P03,2026-06,1.3,Falso positivo
+P03,2026-06,3.4,Confirmado
+P03,2026-07,4.0,Pendente
+P03,2026-08,2.7,Pendente
+P03,2026-08,4.2,Pendente
+P03,2026-08,21.5,Confirmado
+P03,2026-09,11.6,Pendente
+P03,2026-10,1.5,Pendente
+P03,2026-10,5.9,Pendente
+P03,2026-10,0.8,Pendente
+P03,2026-10,7.2,Pendente
+P03,2026-10,5.2,Pendente
+P03,2026-10,4.8,Pendente
+P04,2024-11,1.1,Confirmado
+P04,2024-11,9.9,Falso positivo
+P04,2024-12,9.3,Falso positivo
+P04,2025-01,3.9,Confirmado
+P04,2025-01,2.3,Confirmado
+P04,2025-02,2.3,Confirmado
+P04,2025-03,1.3,Confirmado
+P04,2025-03,1.9,Confirmado
+P04,2025-05,0.7,Confirmado
+P04,2025-05,8.5,Confirmado
+P04,2025-06,2.8,Falso positivo
+P04,2025-06,6.2,Confirmado
+P04,2025-07,1.7,Confirmado
+P04,2025-07,7.3,Falso positivo
+P04,2025-07,5.9,Falso positivo
+P04,2025-07,11.7,Falso positivo
+P04,2025-07,1.4,Confirmado
+P04,2025-08,3.6,Falso positivo
+P04,2025-08,1.4,Confirmado
+P04,2025-08,0.3,Confirmado
+P04,2025-08,0.8,Confirmado
+P04,2025-08,1.8,Falso positivo
+P04,2025-08,4.2,Confirmado
+P04,2025-09,1.0,Confirmado
+P04,2025-09,2.5,Confirmado
+P04,2025-10,2.4,Falso positivo
+P04,2025-10,10.0,Confirmado
+P04,2025-10,0.9,Confirmado
+P04,2025-10,2.1,Confirmado
+P04,2025-10,2.6,Confirmado
+P04,2025-10,2.2,Confirmado
+P04,2025-11,3.7,Falso positivo
+P04,2025-11,1.2,Confirmado
+P04,2025-12,9.3,Confirmado
+P04,2026-01,10.4,Confirmado
+P04,2026-02,3.4,Falso positivo
+P04,2026-02,6.1,Confirmado
+P04,2026-03,0.9,Confirmado
+P04,2026-04,2.6,Confirmado
+P04,2026-04,1.5,Confirmado
+P04,2026-05,3.9,Falso positivo
+P04,2026-05,2.0,Falso positivo
+P04,2026-05,9.6,Confirmado
+P04,2026-06,1.8,Falso positivo
+P04,2026-07,3.5,Confirmado
+P04,2026-07,27.5,Pendente
+P04,2026-07,2.8,Confirmado
+P04,2026-07,4.4,Confirmado
+P04,2026-08,1.8,Confirmado
+P04,2026-08,8.8,Confirmado
+P04,2026-08,1.3,Falso positivo
+P04,2026-08,6.9,Pendente
+P04,2026-08,7.8,Falso positivo
+P04,2026-09,1.7,Pendente
+P04,2026-09,11.0,Confirmado
+P04,2026-09,1.9,Pendente
+P04,2026-09,5.2,Confirmado
+P04,2026-09,1.9,Pendente
+P04,2026-10,6.5,Pendente
+P04,2026-10,3.2,Pendente
+P04,2026-10,7.5,Confirmado
+P04,2026-10,6.8,Pendente
+P04,2026-10,3.3,Pendente
+P05,2024-11,3.6,Confirmado
+P05,2024-12,5.4,Confirmado
+P05,2024-12,1.4,Confirmado
+P05,2025-01,1.8,Confirmado
+P05,2025-02,1.5,Falso positivo
+P05,2025-02,6.0,Confirmado
+P05,2025-02,3.0,Confirmado
+P05,2025-02,8.2,Falso positivo
+P05,2025-02,1.8,Confirmado
+P05,2025-03,11.7,Falso positivo
+P05,2025-03,1.6,Falso positivo
+P05,2025-03,15.8,Confirmado
+P05,2025-03,2.1,Confirmado
+P05,2025-03,14.4,Confirmado
+P05,2025-04,0.8,Confirmado
+P05,2025-04,11.5,Confirmado
+P05,2025-04,2.0,Confirmado
+P05,2025-04,1.6,Confirmado
+P05,2025-04,2.1,Falso positivo
+P05,2025-04,2.8,Confirmado
+P05,2025-04,8.8,Confirmado
+P05,2025-05,2.2,Falso positivo
+P05,2025-05,2.5,Confirmado
+P05,2025-05,0.8,Falso positivo
+P05,2025-05,5.5,Confirmado
+P05,2025-05,1.8,Confirmado
+P05,2025-05,6.4,Confirmado
+P05,2025-06,1.3,Confirmado
+P05,2025-06,6.1,Confirmado
+P05,2025-06,4.3,Confirmado
+P05,2025-06,9.2,Confirmado
+P05,2025-06,1.2,Falso positivo
+P05,2025-06,2.2,Confirmado
+P05,2025-06,3.6,Confirmado
+P05,2025-06,2.0,Confirmado
+P05,2025-06,3.3,Confirmado
+P05,2025-06,0.8,Falso positivo
+P05,2025-06,3.2,Falso positivo
+P05,2025-07,2.6,Confirmado
+P05,2025-07,2.5,Falso positivo
+P05,2025-07,1.4,Confirmado
+P05,2025-07,1.7,Confirmado
+P05,2025-07,0.3,Confirmado
+P05,2025-07,0.5,Confirmado
+P05,2025-07,4.0,Falso positivo
+P05,2025-07,4.6,Confirmado
+P05,2025-07,2.7,Confirmado
+P05,2025-07,6.5,Falso positivo
+P05,2025-07,6.5,Confirmado
+P05,2025-07,2.8,Confirmado
+P05,2025-07,5.1,Confirmado
+P05,2025-07,3.9,Confirmado
+P05,2025-07,5.1,Confirmado
+P05,2025-07,5.9,Confirmado
+P05,2025-07,5.7,Falso positivo
+P05,2025-07,4.3,Confirmado
+P05,2025-08,5.4,Falso positivo
+P05,2025-08,7.9,Confirmado
+P05,2025-08,1.8,Confirmado
+P05,2025-08,1.0,Falso positivo
+P05,2025-08,8.3,Confirmado
+P05,2025-08,5.1,Confirmado
+P05,2025-08,1.6,Falso positivo
+P05,2025-08,1.5,Confirmado
+P05,2025-08,2.5,Confirmado
+P05,2025-08,1.6,Confirmado
+P05,2025-08,1.0,Confirmado
+P05,2025-08,2.1,Falso positivo
+P05,2025-08,3.8,Confirmado
+P05,2025-08,3.5,Confirmado
+P05,2025-08,5.4,Confirmado
+P05,2025-08,1.8,Confirmado
+P05,2025-09,11.3,Confirmado
+P05,2025-09,3.1,Confirmado
+P05,2025-09,0.9,Falso positivo
+P05,2025-09,9.7,Confirmado
+P05,2025-09,2.5,Confirmado
+P05,2025-09,8.6,Confirmado
+P05,2025-09,1.6,Falso positivo
+P05,2025-09,3.0,Falso positivo
+P05,2025-09,4.0,Confirmado
+P05,2025-09,23.0,Confirmado
+P05,2025-09,3.0,Confirmado
+P05,2025-09,6.7,Confirmado
+P05,2025-09,5.9,Confirmado
+P05,2025-09,6.4,Falso positivo
+P05,2025-09,13.3,Confirmado
+P05,2025-09,1.2,Confirmado
+P05,2025-09,0.6,Confirmado
+P05,2025-09,3.0,Falso positivo
+P05,2025-09,7.1,Confirmado
+P05,2025-09,2.2,Falso positivo
+P05,2025-09,2.9,Falso positivo
+P05,2025-09,2.9,Confirmado
+P05,2025-09,1.3,Confirmado
+P05,2025-09,1.6,Confirmado
+P05,2025-10,1.5,Confirmado
+P05,2025-10,16.2,Confirmado
+P05,2025-10,2.5,Confirmado
+P05,2025-10,6.9,Falso positivo
+P05,2025-10,1.0,Confirmado
+P05,2025-10,3.4,Confirmado
+P05,2025-10,0.9,Confirmado
+P05,2025-10,8.7,Falso positivo
+P05,2025-10,2.6,Falso positivo
+P05,2025-10,0.4,Confirmado
+P05,2025-10,3.1,Confirmado
+P05,2025-10,1.8,Falso positivo
+P05,2025-10,2.8,Falso positivo
+P05,2025-11,2.0,Confirmado
+P05,2025-11,1.3,Falso positivo
+P05,2025-11,2.1,Confirmado
+P05,2025-12,1.6,Falso positivo
+P05,2025-12,2.8,Confirmado
+P05,2025-12,6.8,Falso positivo
+P05,2025-12,3.3,Falso positivo
+P05,2026-01,12.2,Falso positivo
+P05,2026-01,4.3,Confirmado
+P05,2026-01,1.1,Falso positivo
+P05,2026-01,8.3,Confirmado
+P05,2026-01,3.6,Confirmado
+P05,2026-02,0.5,Confirmado
+P05,2026-02,1.0,Falso positivo
+P05,2026-02,3.9,Falso positivo
+P05,2026-02,3.6,Confirmado
+P05,2026-02,5.2,Confirmado
+P05,2026-03,1.2,Confirmado
+P05,2026-03,2.7,Confirmado
+P05,2026-03,2.9,Confirmado
+P05,2026-04,5.3,Falso positivo
+P05,2026-04,1.0,Confirmado
+P05,2026-04,2.3,Confirmado
+P05,2026-04,6.2,Falso positivo
+P05,2026-04,2.1,Confirmado
+P05,2026-05,4.2,Confirmado
+P05,2026-05,3.9,Falso positivo
+P05,2026-05,5.0,Confirmado
+P05,2026-06,0.8,Confirmado
+P05,2026-06,4.0,Confirmado
+P05,2026-06,3.1,Confirmado
+P05,2026-06,3.1,Falso positivo
+P05,2026-06,0.7,Confirmado
+P05,2026-06,8.0,Confirmado
+P05,2026-06,5.2,Falso positivo
+P05,2026-06,0.8,Falso positivo
+P05,2026-06,6.1,Confirmado
+P05,2026-06,1.3,Confirmado
+P05,2026-07,4.5,Confirmado
+P05,2026-07,7.3,Confirmado
+P05,2026-07,1.2,Confirmado
+P05,2026-07,1.1,Pendente
+P05,2026-07,5.0,Confirmado
+P05,2026-07,1.5,Confirmado
+P05,2026-07,5.3,Pendente
+P05,2026-07,4.4,Confirmado
+P05,2026-07,5.4,Confirmado
+P05,2026-07,12.2,Confirmado
+P05,2026-07,5.7,Pendente
+P05,2026-07,4.5,Pendente
+P05,2026-07,4.4,Pendente
+P05,2026-07,4.0,Confirmado
+P05,2026-07,1.6,Pendente
+P05,2026-07,3.3,Confirmado
+P05,2026-07,13.1,Falso positivo
+P05,2026-07,0.6,Confirmado
+P05,2026-07,1.3,Falso positivo
+P05,2026-07,12.3,Confirmado
+P05,2026-07,6.1,Confirmado
+P05,2026-07,1.1,Falso positivo
+P05,2026-08,1.6,Confirmado
+P05,2026-08,3.1,Confirmado
+P05,2026-08,8.4,Falso positivo
+P05,2026-08,13.3,Pendente
+P05,2026-08,3.3,Falso positivo
+P05,2026-08,2.7,Confirmado
+P05,2026-08,0.8,Falso positivo
+P05,2026-08,4.9,Confirmado
+P05,2026-08,4.9,Falso positivo
+P05,2026-08,2.4,Pendente
+P05,2026-08,1.0,Confirmado
+P05,2026-08,3.7,Falso positivo
+P05,2026-08,2.7,Pendente
+P05,2026-08,0.7,Confirmado
+P05,2026-08,6.0,Pendente
+P05,2026-08,0.7,Pendente
+P05,2026-08,6.6,Falso positivo
+P05,2026-09,7.8,Confirmado
+P05,2026-09,1.3,Pendente
+P05,2026-09,0.7,Pendente
+P05,2026-09,4.2,Pendente
+P05,2026-09,4.2,Confirmado
+P05,2026-09,3.0,Pendente
+P05,2026-09,4.0,Pendente
+P05,2026-09,0.9,Pendente
+P05,2026-09,9.8,Pendente
+P05,2026-09,4.8,Pendente
+P05,2026-09,6.5,Pendente
+P05,2026-09,1.4,Pendente
+P05,2026-09,5.6,Confirmado
+P05,2026-09,6.8,Pendente
+P05,2026-09,6.0,Pendente
+P05,2026-09,3.8,Pendente
+P05,2026-09,6.8,Pendente
+P05,2026-09,2.1,Pendente
+P05,2026-09,1.9,Pendente
+P05,2026-09,10.3,Pendente
+P05,2026-09,1.3,Pendente
+P05,2026-09,2.0,Pendente
+P05,2026-09,1.6,Pendente
+P05,2026-09,0.6,Pendente
+P05,2026-10,4.3,Pendente
+P05,2026-10,1.4,Pendente
+P05,2026-10,1.9,Pendente
+P05,2026-10,1.6,Pendente
+P05,2026-10,1.1,Pendente
+P05,2026-10,3.8,Pendente
+P05,2026-10,4.7,Pendente
+P05,2026-10,3.7,Pendente
+P05,2026-10,1.5,Pendente
+P05,2026-10,1.7,Pendente
+P05,2026-10,0.5,Pendente
+P05,2026-10,1.4,Pendente
+P05,2026-10,5.6,Pendente
+P05,2026-10,3.3,Pendente
+P05,2026-10,1.9,Pendente
+P05,2026-10,2.4,Pendente
+P05,2026-10,5.5,Pendente
+P05,2026-10,2.4,Pendente
+P05,2026-10,1.4,Pendente
+P05,2026-10,6.1,Pendente
+P05,2026-10,1.3,Pendente
+P05,2026-10,3.1,Confirmado
+P05,2026-10,1.4,Pendente
+P06,2024-12,5.0,Confirmado
+P06,2025-01,2.9,Confirmado
+P06,2025-01,2.2,Falso positivo
+P06,2025-03,2.9,Falso positivo
+P06,2025-03,0.6,Confirmado
+P06,2025-03,14.2,Falso positivo
+P06,2025-04,4.1,Falso positivo
+P06,2025-05,2.5,Confirmado
+P06,2025-06,1.0,Falso positivo
+P06,2025-07,3.8,Confirmado
+P06,2025-07,2.1,Falso positivo
+P06,2025-07,1.8,Confirmado
+P06,2025-07,1.9,Falso positivo
+P06,2025-07,1.7,Confirmado
+P06,2025-07,1.9,Confirmado
+P06,2025-08,1.4,Confirmado
+P06,2025-08,4.1,Confirmado
+P06,2025-08,9.7,Falso positivo
+P06,2025-08,2.9,Falso positivo
+P06,2025-10,2.9,Falso positivo
+P06,2025-10,4.4,Confirmado
+P06,2025-11,1.9,Confirmado
+P06,2025-11,5.4,Falso positivo
+P06,2025-11,5.9,Confirmado
+P06,2026-01,7.0,Confirmado
+P06,2026-01,12.3,Falso positivo
+P06,2026-02,3.1,Confirmado
+P06,2026-03,4.7,Confirmado
+P06,2026-05,1.9,Confirmado
+P06,2026-06,3.5,Confirmado
+P06,2026-07,3.7,Pendente
+P06,2026-07,4.8,Confirmado
+P06,2026-07,7.5,Confirmado
+P06,2026-07,8.3,Pendente
+P06,2026-08,2.0,Confirmado
+P06,2026-08,3.4,Confirmado
+P06,2026-08,34.0,Falso positivo
+P06,2026-09,8.9,Pendente
+P06,2026-10,1.9,Pendente
+P06,2026-10,2.6,Pendente
+P06,2026-10,1.1,Pendente
+P06,2026-10,5.9,Pendente
