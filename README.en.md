@@ -7,7 +7,7 @@ A dashboard for whoever manages a portfolio of carbon projects to track, in one 
 ![Dashboard](outputs/painel_previa.png)
 
 ## 🖥️ Interactive demo
-**[Open the dashboard →](https://ailtoncastro22.github.io/demos/carteira_redd.html)** (interface in Portuguese): filter by project, standard or status; click a project on the map or in the table. Indicators, charts, issues and milestones are recalculated on the spot.
+**[Open the dashboard →](https://ailtoncastro22.github.io/demos/carteira_redd.html?lang=en)** (in English, with a PT/EN switch): filter by project, standard or status; click a project on the map or in the table. Indicators, charts, issues and milestones are recalculated on the spot.
 
 To build it locally: `python src/painel_web.py` creates [`outputs/painel_carteira.html`](outputs/painel_carteira.html), a self-contained HTML file that opens straight in the browser, with no server.
 
@@ -73,4 +73,4 @@ python src/painel_web.py
 ## 🛠️ Technologies
 Python · pandas · GeoPandas · HTML/CSS/JavaScript · Chart.js · Leaflet · self-contained dashboard (no server)
 
-> The dashboard and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
